@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bsf31xixiy8il"]
+
+[ext_resource type="Script" uid="uid://7hflk87xkr16" path="res://scripts/item.gd" id="1_dxj3r"]
+[ext_resource type="Texture2D" uid="uid://dmsx32dgc1ra1" path="res://Assets/sprites/bday_card Background Removed.png" id="2_86gh8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ulp8g"]
+radius = 20.0
+
+[node name="Item" type="Area2D" unique_id=1732951640]
+script = ExtResource("1_dxj3r")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1395969592]
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("2_86gh8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1127044173]
+scale = Vector2(0.15, 0.15)
+shape = SubResource("CircleShape2D_ulp8g")

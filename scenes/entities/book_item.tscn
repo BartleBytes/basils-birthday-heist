@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b2lpe88dn4jq1"]
+
+[ext_resource type="Script" uid="uid://7hflk87xkr16" path="res://scripts/item.gd" id="1_kqpju"]
+[ext_resource type="Texture2D" uid="uid://bdgpsgwl70a6j" path="res://Assets/sprites/book.png" id="2_kqpju"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ulp8g"]
+radius = 60.0
+
+[node name="Item" type="Area2D" unique_id=1732951640]
+position = Vector2(300, 100)
+scale = Vector2(2.5, 2.5)
+script = ExtResource("1_kqpju")
+item_name = "Romantasy Book"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1395969592]
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("2_kqpju")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1127044173]
+scale = Vector2(0.15, 0.15)
+shape = SubResource("CircleShape2D_ulp8g")

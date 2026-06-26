@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dl5rabtp3y6wr"]
+
+[node name="LivingRoom" type="Node2D" unique_id=243350057]
+
+[node name="Floor" type="Sprite2D" parent="." unique_id=838514445]
+
+[node name="Decorations" type="Node2D" parent="." unique_id=394126654]
+
+[node name="Walls" type="Node2D" parent="." unique_id=394896300]
+
+[node name="Doors" type="Node2D" parent="." unique_id=679096927]
+
+[node name="PlayerSpawn" type="Marker2D" parent="." unique_id=1141185140]
